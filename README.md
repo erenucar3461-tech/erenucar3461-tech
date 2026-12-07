@@ -1,16 +1,23 @@
-## Hi there 👋
+### Merhaba, ben Eren Uçar 👋
 
-<!--
-**erenucar3461-tech/erenucar3461-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Fırat Üniversitesi Mekatronik Mühendisliği** 4. sınıf öğrencisiyim. Kontrol sistemleri teorisi, dinamik sistem modelleme, gömülü sistemler, robotik ve mekanik tasarım alanlarında projeler geliştiriyorum.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Odak Alanlarım ve Kullandığım Araçlar
+
+* **Kontrol & Simülasyon:** MATLAB, Simulink, Durum-Uzayı (State-Space) Modelleme, PID & LQR Kontrolcü Tasarımı, Sayısal Kontrol
+* **Gömülü Sistemler & Programlama:** C, C#, Python, ESP32, Arduino, PIC16F877A
+* **Robotik & Endüstriyel Otomasyon:** ABB RobotStudio (RAPID), Siemens PLC (TIA Portal)
+* **CAD & Elektronik Tasarım:** SolidWorks, AutoCAD, Proteus, KiCad
+
+---
+
+### 📌 Öne Çıkan Projelerim
+
+* **[Ters Sarkaç Sistemi için LQR ve PID Kontrolcü Tasarımı](https://github.com/erenucar3461-tech/inverted-pendulum-pid-lqr):** Doğrusal olmayan ters sarkaç sisteminin durum-uzayı modeli üzerinde LQR ve PID kontrolcülerin dengeleme performanslarının MATLAB analizi.
+
+---
+
+### 📫 İletişim
+* **GitHub:** [@erenucar3461-tech](https://github.com/erenucar3461-tech)

@@ -1,24 +1,28 @@
-### Merhaba, ben Eren Uçar 👋
+# Merhaba, ben Eren Uçar 👋
+**Mekatronik Mühendisliği 4. Sınıf Öğrencisi | Kontrol Sistemleri, Endüstriyel Robotik ve Gömülü Yazılım**
 
-**Fırat Üniversitesi Mekatronik Mühendisliği** 4. sınıf öğrencisiyim. Kontrol sistemleri teorisi, dinamik sistem modelleme, gömülü sistemler, robotik ve mekanik tasarım alanlarında projeler geliştiriyorum.
-
----
-
-### 🛠️ Odak Alanlarım ve Kullandığım Araçlar
-
-* **Kontrol & Simülasyon:** MATLAB, Simulink, Durum-Uzayı (State-Space) Modelleme, PID & LQR Kontrolcü Tasarımı, Sayısal Kontrol
-* **Gömülü Sistemler & Programlama:** C, C#, Python, ESP32, Arduino, PIC16F877A
-* **Robotik & Endüstriyel Otomasyon:** ABB RobotStudio (RAPID), Siemens PLC (TIA Portal)
-* **CAD & Elektronik Tasarım:** SolidWorks, AutoCAD, Proteus, KiCad
+Teorik kontrol modellerini simülasyon ortamlarında doğrulamaya ve mikrodenetleyiciler üzerinde gerçek zamanlı gömülü sistemlere aktarmaya odaklanıyorum.
 
 ---
 
-### 📌 Öne Çıkan Projelerim
-
-* **[Ters Sarkaç Sistemi için LQR ve PID Kontrolcü Tasarımı](https://github.com/erenucar3461-tech/inverted-pendulum-pid-lqr):** Doğrusal olmayan ters sarkaç sisteminin durum-uzayı modeli üzerinde LQR ve PID kontrolcülerin dengeleme performanslarının MATLAB analizi.
-* **[Sayısal Kontrol: Sürekli ve Ayrık Zamanlı PID Karşılaştırması](https://github.com/erenucar3461-tech/discrete-pid-control-matlab):** DC motor hız kontrol sisteminde Tustin dönüşümü ile ayrıklaştırılan PID kontrolcünün farklı örnekleme sürelerindeki ($T_s$) kararlılık ve basamak yanıtı analizi.
+## 🛠️ Teknik Yetkinlikler
+* **Kontrol & Simülasyon:** MATLAB, Simulink, Simscape Electrical, Durum Uzayı (State-Space), LQR, Ayrık Zamanlı ($z$-Domeni) PID
+* **Endüstriyel Robotik:** ABB RobotStudio, RAPID Programlama, Yörünge ve Ofset Planlama, Kinematik Modelleme
+* **Gömülü Sistemler:** C / C++, PlatformIO, ESP32, PIC16F877A, Donanım Kesmeleri (ISR), PWM & Enkoder Arayüzleri
+* **CAD / CAE:** SolidWorks, AutoCAD, Fusion 360, ANSYS
 
 ---
 
-### 📫 İletişim
+## 🚀 Öne Çıkan Projeler
+
+| Proje | Alan | Kullanılan Teknolojiler | Açıklama |
+| :--- | :--- | :--- | :--- |
+| **[ESP32 Ayrık Zamanlı DC Motor PID Kontrolü](https://github.com/erenucar3461-tech/esp32-discrete-pid-motor-control)** | Gömülü Sistemler | C++, ESP32, PlatformIO | $100\text{ Hz}$ deterministik döngü, anti-windup koruması ve HIL simülasyon moduna sahip hız kontrolcüsü. |
+| **[ABB RobotStudio Çok Katmanlı Paletleme](https://github.com/erenucar3461-tech/abb-robotstudio-palletizing)** | Endüstriyel Robotik | ABB RobotStudio, RAPID | Konveyörden vakumlu tutucu ile parça alma ve `Offs` fonksiyonu ile 3×2 çok katmanlı palet dizilimi. |
+| **Sayısal Kontrol Sistemleri ($z$-Domeni)** | Kontrol Teorisi | MATLAB | Ayrık zamanlı sistem analizi, örnekleme periyodu etkileri ve dijital PID kontrolcü tasarımı. |
+| **Modern Kontrol Sistemleri (LQR & PID)** | Kontrol Teorisi | MATLAB | Durum uzayı modellemesi, kararlılık analizi ve LQR / klasik PID kontrolcü karşılaştırması. |
+
+---
+
+## 📫 İletişim
 * **GitHub:** [@erenucar3461-tech](https://github.com/erenucar3461-tech)
